@@ -1,0 +1,60 @@
+/* Center the app */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+/* Main container (matches your className="Add") */
+.Add {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.Add h1 {
+  font-size: 40px;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Buttons */
+.Add button {
+  margin: 10px;
+  padding: 12px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Individual button colors */
+.Add button:nth-child(2) {
+  background-color: #28a745; /* Add */
+  color: white;
+}
+
+.Add button:nth-child(3) {
+  background-color: #ff4d4d; /* Minus */
+  color: white;
+}
+
+.Add button:nth-child(4) {
+  background-color: #6c757d; /* Reset */
+  color: white;
+}
+
+/* Hover effect */
+.Add button:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
