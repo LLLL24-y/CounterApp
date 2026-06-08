@@ -30,14 +30,6 @@ npm install
 npm start
 ```
 
----
-
-## 📸 Preview
-
-(Add your screenshot here)
-
----
-
 ## 📜 License
 
 This project is open-source.
